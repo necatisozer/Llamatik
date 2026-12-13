@@ -212,6 +212,10 @@ The **Llamatik App** showcases:
 <a href="https://play.google.com/store/apps/details?id=com.llamatik.app.android"><img src="assets/google-play-button.png" width="200px"/></a>
 <a href="https://apple.co/3Md7EIh"><img src="assets/app-store-button.png" width="200px"/></a>
 
+### 🤗 Open models from Hugging Face
+
+"Use this model → Llamatik" on a Hugging Face model page opens `https://www.llamatik.com/open_from_hf?model=<owner/repo>[&file=<path>]`: the app on Android and iOS once the domain is verified, otherwise a web page with an **Open in Llamatik** button (`llamatik://`) and download links. Nothing is downloaded until you confirm in the app. See [docs/HUGGING_FACE_DEEP_LINKS.md](docs/HUGGING_FACE_DEEP_LINKS.md) for the format, platform status, what is still missing (signing fingerprints, deployment) and how to test it.
+
 ---
 
 ## 🔧 Use Cases
